@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\StaffController;
+use App\Http\Controllers\ServiceController;
 
 
 /*
@@ -34,3 +35,5 @@ Route::controller(StaffController::class)->group(function(){
     Route::put('/staff/{id}', 'update');            // Update staff
     Route::delete('/staff/{id}', 'destroy');        // Delete staff
 });
+
+Route::apiResource('services', ServiceController::class);
